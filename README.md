@@ -33,7 +33,7 @@ How much space between sections? Which corner radius? Is 14px fine for body text
 - **Tokens in your stack.** Plain CSS, Tailwind, MUI, Ant Design, shadcn/ui, Bootstrap, Sass, SwiftUI or Jetpack Compose. Colours are built from your brand colour, in light and dark, and every text pair's contrast is shown before anything is written.
 - **A reviewer that ranks what matters.** One list, most serious first, each finding with where it is, the rule, its source and the fix. `wcag` goes through all 55 Level A and AA criteria of WCAG 2.2.
 
-GUIdance is not a UI kit: no components, no templates, no scripts. Your components, framework and design stay yours; GUIdance makes them consistent. On an existing project, start with one page:
+GUIdance is not a UI kit: no components and no templates. Its only code is a small contrast calculator, so ratios are computed, not estimated. Your components, framework and design stay yours; GUIdance makes them consistent. On an existing project, start with one page:
 
 ```
 /guidance:review /settings
@@ -81,7 +81,7 @@ In a Claude Code session:
 /plugin install guidance --marketplace Sladeck/GUIdance
 ```
 
-Type `/guidance:` to see the commands. Update with `/plugin marketplace update guidance`.
+Type `/guidance:` to see the commands. To update, refresh the marketplace with `/plugin marketplace update guidance`, then update the plugin: Update now in the Installed tab of `/plugin`, or `claude plugin update guidance@guidance` in a terminal. Restart Claude Code to apply it.
 
 Nothing else is required. A browser Claude can drive is optional: with one, Claude can look at the page it reviewed in the code, and `/guidance:wcag` can check a live page by its URL.
 
