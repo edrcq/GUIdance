@@ -6,7 +6,7 @@ The items follow the sections of the rules (index: `references/rules.md`); each 
 
 How to check:
 
-- Colours: compute contrast by hand with `references/data/colour/contrast.md` and show the working. Say that ratios are computed by hand, and name those within 0.3 of their threshold.
+- Colours: compute contrast as `references/data/colour/contrast.md` says, with its script when you can run code and by hand otherwise, and show the result or the working. Say which way the ratios were computed, and name those within 0.3 of their threshold.
 - Sizes and spacing: follow tokens and aliases to the real value before judging it, and find it in the scale file's list (`references/data/scales/`) before calling it off the scale: a value in the list is on it. In a component library, convert the library's units first (MUI `sx` spacing multiplies `theme.spacing`; `sx` `borderRadius` multiplies `shape.borderRadius`).
 - Responsive behaviour: read the media queries and what changes at each one.
 
